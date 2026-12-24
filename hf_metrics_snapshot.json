@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T15:50:27+00:00",
+  "generated_at": "2026-12-24T15:44:39+00:00",
   "family": "Jade",
   "owner": "Madras1",
   "official_model_count": 9,
   "community_model_count": 9,
   "totals": {
-    "downloads_30d": 5735,
-    "downloads_all_time": 55407
+    "downloads_30d": 5934,
+    "downloads_all_time": 55681
   },
   "official_totals": {
-    "downloads_30d": 1232,
-    "downloads_all_time": 10691
+    "downloads_30d": 1250,
+    "downloads_all_time": 10716
   },
   "community_totals": {
-    "downloads_30d": 4503,
-    "downloads_all_time": 44716
+    "downloads_30d": 4684,
+    "downloads_all_time": 44965
   },
   "official_models": [
     {
@@ -22,32 +22,32 @@
       "display_name": "Jade-20B",
       "repo_id": "Madras1/Jade-20B",
       "hf_url": "https://huggingface.co/Madras1/Jade-20B",
-      "downloads_30d": 38,
-      "downloads_all_time": 1492
+      "downloads_30d": 41,
+      "downloads_all_time": 1495
     },
     {
       "slug": "jade-14b",
       "display_name": "Jade-14B",
       "repo_id": "Madras1/Jade-14B",
       "hf_url": "https://huggingface.co/Madras1/Jade-14B",
-      "downloads_30d": 39,
-      "downloads_all_time": 1764
+      "downloads_30d": 41,
+      "downloads_all_time": 1766
     },
     {
       "slug": "jade-72b",
       "display_name": "Jade72b",
       "repo_id": "Madras1/Jade72b",
       "hf_url": "https://huggingface.co/Madras1/Jade72b",
-      "downloads_30d": 15,
-      "downloads_all_time": 483
+      "downloads_30d": 17,
+      "downloads_all_time": 485
     },
     {
       "slug": "jade-8b",
       "display_name": "Jade8b",
       "repo_id": "Madras1/Jade8b",
       "hf_url": "https://huggingface.co/Madras1/Jade8b",
-      "downloads_30d": 22,
-      "downloads_all_time": 887
+      "downloads_30d": 25,
+      "downloads_all_time": 890
     },
     {
       "slug": "jade-4b",
@@ -55,7 +55,7 @@
       "repo_id": "Madras1/Jade4b",
       "hf_url": "https://huggingface.co/Madras1/Jade4b",
       "downloads_30d": 30,
-      "downloads_all_time": 1069
+      "downloads_all_time": 1071
     },
     {
       "slug": "jade-1.7b",
@@ -63,23 +63,23 @@
       "repo_id": "Madras1/Jade1.7b",
       "hf_url": "https://huggingface.co/Madras1/Jade1.7b",
       "downloads_30d": 23,
-      "downloads_all_time": 1798
+      "downloads_all_time": 1799
     },
     {
       "slug": "jade-0.6b",
       "display_name": "Jade0.6b",
       "repo_id": "Madras1/Jade0.6b",
       "hf_url": "https://huggingface.co/Madras1/Jade0.6b",
-      "downloads_30d": 104,
-      "downloads_all_time": 1084
+      "downloads_30d": 105,
+      "downloads_all_time": 1085
     },
     {
       "slug": "jade-8b-gguf",
       "display_name": "Jade8b-GGUF",
       "repo_id": "Madras1/Jade8b-GGUF",
       "hf_url": "https://huggingface.co/Madras1/Jade8b-GGUF",
-      "downloads_30d": 944,
-      "downloads_all_time": 1974
+      "downloads_30d": 951,
+      "downloads_all_time": 1985
     },
     {
       "slug": "jade-tinygpt-ptbr",
@@ -96,72 +96,72 @@
       "display_name": "Jade-20B-i1-GGUF",
       "repo_id": "mradermacher/Jade-20B-i1-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade-20B-i1-GGUF",
-      "downloads_30d": 1053,
-      "downloads_all_time": 13752
+      "downloads_30d": 1133,
+      "downloads_all_time": 13838
     },
     {
       "slug": "jade-20b-gguf",
       "display_name": "Jade-20B-GGUF",
       "repo_id": "mradermacher/Jade-20B-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade-20B-GGUF",
-      "downloads_30d": 466,
-      "downloads_all_time": 5606
+      "downloads_30d": 499,
+      "downloads_all_time": 5667
     },
     {
       "slug": "jade-14b-i1-gguf",
       "display_name": "Jade-14B-i1-GGUF",
       "repo_id": "mradermacher/Jade-14B-i1-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade-14B-i1-GGUF",
-      "downloads_30d": 1480,
-      "downloads_all_time": 8858
+      "downloads_30d": 1487,
+      "downloads_all_time": 8876
     },
     {
       "slug": "jade-14b-gguf",
       "display_name": "Jade-14B-GGUF",
       "repo_id": "mradermacher/Jade-14B-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade-14B-GGUF",
-      "downloads_30d": 330,
-      "downloads_all_time": 2341
+      "downloads_30d": 332,
+      "downloads_all_time": 2357
     },
     {
       "slug": "jade-4b-i1-gguf",
       "display_name": "Jade4b-i1-GGUF",
       "repo_id": "mradermacher/Jade4b-i1-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade4b-i1-GGUF",
-      "downloads_30d": 305,
-      "downloads_all_time": 4189
+      "downloads_30d": 342,
+      "downloads_all_time": 4228
     },
     {
       "slug": "jade-4b-gguf",
       "display_name": "Jade4b-GGUF",
       "repo_id": "mradermacher/Jade4b-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade4b-GGUF",
-      "downloads_30d": 231,
-      "downloads_all_time": 2088
+      "downloads_30d": 230,
+      "downloads_all_time": 2094
     },
     {
       "slug": "jade-1.7b-i1-gguf",
       "display_name": "Jade1.7b-i1-GGUF",
       "repo_id": "mradermacher/Jade1.7b-i1-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade1.7b-i1-GGUF",
-      "downloads_30d": 299,
-      "downloads_all_time": 4370
+      "downloads_30d": 301,
+      "downloads_all_time": 4372
     },
     {
       "slug": "jade-1.7b-gguf",
       "display_name": "Jade1.7b-GGUF",
       "repo_id": "mradermacher/Jade1.7b-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade1.7b-GGUF",
-      "downloads_30d": 221,
-      "downloads_all_time": 1896
+      "downloads_30d": 239,
+      "downloads_all_time": 1914
     },
     {
       "slug": "jade-0.6b-gguf",
       "display_name": "Jade0.6b-GGUF",
       "repo_id": "mradermacher/Jade0.6b-GGUF",
       "hf_url": "https://huggingface.co/mradermacher/Jade0.6b-GGUF",
-      "downloads_30d": 118,
-      "downloads_all_time": 1616
+      "downloads_30d": 121,
+      "downloads_all_time": 1619
     }
   ]
 }
